@@ -1,0 +1,13 @@
+#enviroment
+venv/
+
+#data
+data/
+*.parquet
+
+#security
+.env
+
+#system
+.idea/
+__pycache__/
